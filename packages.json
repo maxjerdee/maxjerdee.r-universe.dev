@@ -1,7 +1,7 @@
 [
   {
-    "package": "asbm",
-    "url": "https://github.com/maxjerdee/asbm",
-    "subdir": "bindings/r"
+    "package": "communityhierarchy",
+    "url": "https://github.com/maxjerdee/community-hierarchy",
+    "subdir": "R-package"
   }
 ]
